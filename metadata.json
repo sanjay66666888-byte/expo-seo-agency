@@ -1,0 +1,6 @@
+{
+  "name": "SiteScore – Digital Marketing Audit Tool",
+  "description": "Analyze any website URL for SEO, technical health, content opportunities, keyword intent, AI search visibility, and prioritized action plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
